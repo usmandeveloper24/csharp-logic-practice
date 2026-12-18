@@ -1,86 +1,76 @@
-﻿//Day 03
-//6203 ulta karna ha 
+﻿//Day 04
 
-//int number = 6203;
-//int reverse =0;
-//while (number > 0)
+//Sawal: int number = 7; lo, aur check kar ke print karo "Prime" ya "Not Prime"
+
+//int number = 7;
+//bool isPrime = true;
+//for (int i=2;i<=number-1;i++)
 //{
-//    int lastDigit = number % 10;
-//    reverse = reverse * 10 + lastDigit;
-//        number /= 10;
+//    if (number % i == 0)
+//    {
+//        isPrime = false;
+//        break;
+//    }
+
+
 //}
-//Console.WriteLine( reverse);
+//if(isPrime)
+//{
+//    Console.WriteLine("the number is  prime");
+//}
+//else
+//{
+//    Console.WriteLine( "the number is not prime ");
+//}
 
-//Sawal 1: number mein kitne zero hain?
-//int number = 50407;
-//Output: Zeros = 2
 
-//int number = 50407;
+
+//int number = 1;
 //int count = 0;
-//while(number>0)
+
+//for (int i = 2; i <= number - 1; i++)
 //{
-//    int lastDigit = number % 10;
-//    if(lastDigit==0)
+//    if (number % i == 0)
+
 //    {
-//        count ++;
+//        count = count + 1;
 //    }
-//    number /= 10;
 //}
-//Console.WriteLine( "Zeros="+count);
-
-//pehla digit(sab se aage wala)
-//int number = 7392;
-//output: first digit = 7
-//int number = 7392;
-//int firstdigit = number;
-
-//while (number >= 10)
+//if (count == 0)
 //{
-//    number = number / 10;
-
+//    Console.WriteLine("the number is prime");
 //}
-//firstdigit = number;
-//console.writeline(firstdigit );
-
-//int number = 105;
-//int firstDigt = 0;
-//while(number>=10)
+//else
 //{
-//    number /= 10;
+//    Console.WriteLine("the number is not prime"); ;
 //}
-//firstDigt = number;
-//Console.WriteLine( firstDigt);
+//fibnocci series
+//int a = 0;
+//int b = 1;
+//int c;
 
-//Sawal 3: pehle aur aakhri digit ka sum (mix)
-//int number = 7392;
-
-//int number =105;
-//int sum = 0;
-//int lastDigit = number % 10;
-//sum = lastDigit;
-//while(number>=10)
+//for (int i = 1; i <= 10; i++)
 //{
-//    number /= 10;
-//}
-//sum = sum + number;
-//Console.WriteLine( "sum="+sum);
-//for (int row = 1; row <= 3; row++)
-//{
-//    for (int col = 1; col <= row; col++)
-//    {
-//        Console.Write( "*");     // Write → star saath saath, ek hi line mein
-//    }
-//    Console.WriteLine( );
+//    Console.Write(a + " ");
+
+//    c = a + b;
+//    a = b;
+//    b = c;
 
 //}
-//nested loop
 
+//GCD of 12 AND 18
 
-for (int i=1;i<=5;i++)
+int a = 12;
+int b = 18;
+int gcd = 1;
+
+for (int i=1;i<=a;i++)
 {
-    for (int j=1;j<=i;j++)
+    if(a%i==0 && b%i==0)
     {
-        Console.Write( i);
+        gcd = i;
     }
-    Console.WriteLine( );
 }
+Console.WriteLine( gcd);
+
